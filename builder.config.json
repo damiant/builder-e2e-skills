@@ -85,6 +85,7 @@
     "playwright-cli",
     "agent-browser *",
     "agent-browser",
+    "npx agent-browser *",
     "node *",
     "node"
   ]
